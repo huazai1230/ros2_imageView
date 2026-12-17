@@ -1,0 +1,42 @@
+# Build directories (CMake / colcon)
+build/
+install/
+log/
+devel/
+
+# CMake artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Qt generated files
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.autosave
+
+# Object files and libraries
+*.o
+*.obj
+*.so
+*.so.*
+*.a
+*.dylib
+
+# Editor / IDE
+.idea/
+*.swp
+*.user
+
+# Recorded videos and logs
+*.mp4
+*.avi
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
